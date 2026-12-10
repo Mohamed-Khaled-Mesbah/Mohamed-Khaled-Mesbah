@@ -1,16 +1,53 @@
-## Hi there 👋
+Hi, I’m Mohamed Khaled Mesbah 👋
 
-<!--
-**Mohamed-Khaled-Mesbah/Mohamed-Khaled-Mesbah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-Year Computer Science Student at the German International University (GIU).
 
-Here are some ideas to get you started:
+🔐 Cybersecurity Major | 💻 Programming Teaching Assistant
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+I’m a Computer Science student passionate about Cybersecurity, Software Development, and emerging technologies.
+
+I enjoy building practical projects, solving technical problems, and continuously expanding my knowledge through academic and personal projects.
+
+Currently exploring cybersecurity concepts and strengthening my software development skills.
+
+Technical Skills
+
+Programming Languages
+
+* Python
+* C++
+* Java
+* SQL
+* JavaScript
+* TypeScript
+
+Technologies & Tools
+
+* Git & GitHub
+* Node.js
+* React.js
+* Next.js
+* MongoDB
+* Firebase
+* Docker
+
+Featured Projects
+
+* Code Analyzer: Web-based code analysis application with an interactive editor and AI assistance.
+* Bike Sharing Demand Prediction: Machine Learning project using regression and feature engineering.
+* WAYORA: Travel planning and booking platform developed using modern web technologies.
+* Jakaro Board Game: University software development project.
+
+Education
+
+German International University (GIU)
+B.Sc. in Computer Science
+Major: Cybersecurity
+Expected Graduation: 2028
+
+Connect With Me
+
+* LinkedIn: Add your LinkedIn URL here
+* GitHub: https://github.com/Mohamed-Khaled-Mesbah
